@@ -1,0 +1,21 @@
+# Virtual environment (204M, machine-specific — never commit)
+.venv/
+venv/
+
+# Python caches / build
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build / run output (regenerable by the pipeline)
+*.db
+*.sqlite
+*.sqlite3
+artifacts/*
+!artifacts/.gitkeep
+
+# OS
+.DS_Store
